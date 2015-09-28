@@ -12,7 +12,7 @@ Once you have cloned the repository, you will need sphinx to compile the pages. 
 
 https://www.continuum.io/downloads
 
-Once you have downloaded it, you should be able to open a command window and run:
+Once you have downloaded it, you should be able to open a command window in the em folder and run:
 
 ```
 make html
