@@ -1,12 +1,19 @@
-Here are a couple resources:
+Resources:
+----------
 - http://sphinx-doc.org/markup/
 - http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html
 
-and some tips here:
+Tips:
+-----
 
-- Math, displayed:
+**Math**
+- displayed:
 ```
 .. math::
     ax = b
     :label:line
+```
+- inline:
+```
+\\(ax = b\\)
 ```
