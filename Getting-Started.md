@@ -20,3 +20,8 @@ make html
 
 and have a local version of the website compile. It will be in the folder _build/html. The homepage is index.html. 
 
+If you are have anaconda but are getting an error regarding the alabaster theme, try running
+
+```
+pip install --upgrade sphinx
+```
