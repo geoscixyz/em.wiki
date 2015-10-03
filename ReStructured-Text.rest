@@ -1,0 +1,36 @@
+Resources:
+----------
+- http://sphinx-doc.org/markup/
+- http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html
+
+Example:
+--------
+
+Some inline math looks like ``\\(\\boldsymbol{\\nabla} \\times \\mathbf{e} = -\\frac{\\partial \\mathbf{b}}{\\partial t}\\)``. To include something from the equation bank...
+
+```
+.. include:: ../equation_bank/ohms_law_freq.rst
+```
+
+and to reference something from the equation bank by number ``:eq:`ohms_law_freq```. 
+
+To reference another page, you do ``:ref:`constitutive_relations_index``` (note that this is at the top of the file constitutive_relations/index.rst)
+
+
+To ``**bold**`` and to ``*italicize*``
+
+
+Tips:
+-----
+
+**Math**
+- displayed:
+```
+.. math::
+    ax = b
+    :label:line
+```
+- inline:
+```
+\\(ax = b\\)
+```
