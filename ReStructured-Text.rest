@@ -2,6 +2,7 @@ Resources:
 ----------
 - http://sphinx-doc.org/markup/
 - http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html
+- http://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html
 
 Example:
 --------
