@@ -1,6 +1,0 @@
-Welcome to the em wiki!
------------------------
-
-Here we have a collection of resources, including links and tips on development practice, for contributors.
-
-Please add resources and tips that you find useful. 
