@@ -49,3 +49,4 @@ To reference something from the equation bank by number ``:eq:`ohms_law_freq```.
 **Some Quirks**
 
 - inline math needs `\\` while displayed math needs only `\` for characters and tex math
+- before and after and of the new environments (ie. `..math::`, `..include::`, `..figure::`, tables, and lists), include a line break
