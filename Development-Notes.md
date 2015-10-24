@@ -1,0 +1,1 @@
+This page is meant to keep track of changes and decisions on repository structure, organization, layout, etc. 
