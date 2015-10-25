@@ -1,5 +1,6 @@
 Resources
 ---------
+
 - http://sphinx-doc.org/markup/
 - http://docutils.sourceforge.net/docs/ref/rst/restructuredtext.html
 - http://thomas-cokelaer.info/tutorials/sphinx/rest_syntax.html
@@ -48,5 +49,6 @@ To reference something from the equation bank by number ``:eq:`ohms_law_freq```.
 
 **Some Quirks**
 
+- spaces matter. Be sure to use "indent using spaces" in your text editor (if using sublime see bottom right of window). 
 - inline math needs `\\` while displayed math needs only `\` for characters and tex math
 - before and after and of the new environments (ie. `..math::`, `..include::`, `..figure::`, tables, and lists), include a line break
