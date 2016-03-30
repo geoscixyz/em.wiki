@@ -1,1 +1,11 @@
-This page is meant to keep track of changes and decisions on repository structure, organization, layout, etc. 
+**Purpose** 
+
+Each page should have a purpose! To highlight it, we use the topic box with the title Purpose
+
+```
+.. topic:: Purpose
+
+   To facilitate the understanding and use of
+   electromagnetics in solving exploration, geotechnical and environmental
+   problems.
+```
