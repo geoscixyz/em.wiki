@@ -6,8 +6,7 @@ If you are new to GitHub, here are a couple good places to get started:
 - https://guides.github.com/activities/hello-world/
 - https://training.github.com/kit/foundations/
 
-We also have made a pdf "Github Online Editor Introduction" that summarize the steps to edit files online.
-[Github Online Editor Introduction](./files/Github_OnlineEdition_Introduction.pdf)
+We also have made a pdf [Github Online Editor Introduction](./files/Github_OnlineEdition_Introduction.pdf "Github Online Editor Introduction") that summarize the steps to edit files online.
 
 SourceTree
 ----------
